@@ -1,0 +1,39 @@
+#row {
+  width: 700px;
+  background: #1b263b;
+  padding: 30px;
+  border-radius: 20px;
+
+  text-align: center;
+  box-shadow: 0 0 20px gold;
+}
+
+h1 {
+  color: gold;
+  margin-bottom: 30px;
+}
+
+p {
+  background: #415a77;
+  color: white;
+  padding: 15px;
+  border-radius: 12px;
+  cursor: pointer;
+  margin: 10px 0;
+  transition: 0.3s;
+}
+
+p:hover {
+  background: gold;
+  color: black;
+  transform: scale(1.05);
+}.as {
+    margin: 0 30PX;
+}
+#but{
+    width: 50px;
+    height: 50px;
+    background-color: #1b263b;
+    border-radius: 50%;
+    color: aliceblue;
+}
